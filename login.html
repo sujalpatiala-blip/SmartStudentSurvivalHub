@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>Login — StudyFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="index.html">📚 StudyFlow</a>
+        <a class="button-link" href="index.html">Back to dashboard <span aria-hidden="true">→</span></a>
+    </header>
+    <main class="login-page">
+        <section class="card login-card" aria-labelledby="loginTitle">
+            <p class="eyebrow">WELCOME BACK</p>
+            <h1 id="loginTitle">Log in to StudyFlow</h1>
+            <p class="muted">This sample form is for the page design only; it does not authenticate or store your password.</p>
+            <form id="loginForm" class="login-form">
+                <label for="loginEmail">Email</label>
+                <input id="loginEmail" name="email" type="email" autocomplete="username" placeholder="you@example.com" required>
+                <label for="loginPassword">Password</label>
+                <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="6">
+                <button type="submit">Continue</button>
+                <p id="loginMessage" class="status-message" aria-live="polite"></p>
+            <p class="muted small">Want the React version? <a href="login-react.html">Open React login page</a></p>
+            </form>
+        </section>
+
+    </main>
+    <script src="login.js"></script>
+</body>
+</html>

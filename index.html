@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>StudyFlow — Student Survival Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="#dashboard">📚 StudyFlow</a>
+        <nav aria-label="Main navigation">
+            <a href="#dashboard" data-page-link="dashboard">Dashboard</a><a href="#attendance" data-page-link="attendance">Attendance</a>
+            <a href="#timetable" data-page-link="timetable">Timetable</a><a href="#quiz" data-page-link="quiz">Quiz</a>
+            <a href="#course-plan" data-page-link="course-plan">Course plan</a>
+        </nav>
+        <button id="darkModeBtn" class="secondary" type="button">🌙 Dark mode</button>
+        <a class="button-link" href="login.html">Log in</a>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR STUDENT SURVIVAL HUB</p>
+                <h1>Study smarter.<br><span>Feel more in control.</span></h1>
+                <p>Keep classes, attendance, practice and small wins together in one simple space.</p>
+            <a class="button-link" href="#dashboard">Open my dashboard <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-note"><span class="note-icon">✦</span><strong>One step at a time</strong><p>Pick one useful thing to do next. You’ve got this.</p></div>
+        </section>
+
+        <section id="dashboard" class="section dashboard">
+            <div class="section-heading"><div><p class="eyebrow">A QUICK CHECK-IN</p><h2>Your dashboard</h2></div><p id="todayLabel" class="muted"></p></div>
+            <div class="cards">
+                <article class="card stat-card"><span class="stat-icon purple">📚</span><div><p class="stat-label">Subjects</p><p class="stat-value" id="subjectCount">0</p></div></article>
+                <article class="card stat-card"><span class="stat-icon green">✅</span><div><p class="stat-label">Attendance today</p><p class="stat-value" id="attendanceStat">0 classes</p></div></article>
+                <article class="card stat-card"><span class="stat-icon amber">🎯</span><div><p class="stat-label">Study tasks done</p><p class="stat-value" id="taskCount">0</p></div></article>
+                <article class="card stat-card"><span class="stat-icon blue">⚡</span><div><p class="stat-label">Quiz best score</p><p class="stat-value" id="quizBest">—</p></div></article>
+            </div>
+        </section>
+
+        <section id="course-plan" class="section course-plan-section">
+            <div class="section-heading">
+                <div><p class="eyebrow">FRONT END ENGINEERING II</p><h2>Course plan</h2></div>
+                <p class="muted">A complete 90-lecture roadmap from web foundations to a polished React capstone.</p>
+            </div>
+            <div class="course-grid">
+                <article class="card course-card"><span class="lecture-range">LECTURES 1–6</span><h3>HTML & CSS foundations</h3><p>HTML5 structure, semantic tags, accessibility basics, CSS3 fundamentals, the box model, Flexbox, Grid, responsive design, media queries and mobile-first layouts.</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 7–12</span><h3>JavaScript essentials</h3><p>Variables, functions, arrays, objects, loops, browser developer tools, VS Code setup and Git/GitHub basics.</p><p class="project-note"><strong>Mini project:</strong> Static responsive landing page</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 13–18</span><h3>Modern JavaScript & browser APIs</h3><p>ES6+ let/const, arrow functions, destructuring, spread/rest, modules, imports/exports, Promises, async/await, fetch, DOM manipulation, events, browser storage, JSON and forms.</p><p class="project-note"><strong>Mini project:</strong> Interactive to-do app</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 19–24</span><h3>React setup & first UI</h3><p>Handling events and forms, controlled components, and setting up a React project with Vite or CRA.</p><p class="project-note"><strong>Mini project:</strong> Counter app or product card UI</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 25–30</span><h3>React fundamentals</h3><p>Component-based architecture, JSX, components, props, state, rendering lists and conditional rendering.</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 31–36</span><h3>React hooks & reusable UI</h3><p>useState, useEffect, useRef, useMemo, useCallback, component composition, reusable UI, custom hooks, lifting state up and prop drilling basics.</p><p class="project-note"><strong>Mini project:</strong> Weather app or notes app</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 37–42</span><h3>Routing & navigation</h3><p>React Router, nested and dynamic routes, route params, protected routes and 404 pages.</p><p class="project-note"><strong>Evaluation:</strong> Project Based Evaluation-I (Lectures 1–42)</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 43–48</span><h3>Multi-page SPA design</h3><p>Navigation layout, page structure and planning a multi-page single-page application.</p><p class="project-note"><strong>Mini project:</strong> Portfolio site with routing</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 49–54</span><h3>Shared state & data flow</h3><p>Context API, state architecture, global vs local state, introduction to Redux Toolkit or Zustand, and async state with loading/error handling.</p><p class="project-note"><strong>Mini project:</strong> Shopping cart or dashboard</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 55–60</span><h3>Forms & validation</h3><p>React form handling, validation strategies and reusable input components.</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 61–66</span><h3>Reusable interactions</h3><p>Modals, tabs, dropdowns, toast notifications, and search, filter and sort patterns.</p><p class="project-note"><strong>Mini project:</strong> Registration form with validation</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 67–72</span><h3>APIs & data workflows</h3><p>REST APIs with fetch/axios, loading states, retries, error handling, pagination, infinite scroll, debouncing, CRUD workflows and third-party APIs.</p><p class="project-note"><strong>Mini project:</strong> Movie search app or GitHub profile viewer<br><strong>Evaluation:</strong> Project Based Evaluation-II (Lectures 1–72)</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 73–78</span><h3>Testing & performance</h3><p>Jest and React Testing Library, unit, integration and UI tests, memoization, lazy loading and code splitting.</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 79–84</span><h3>Production-ready React</h3><p>Component re-renders, production best practices, build and deployment workflows, environment variables and production configuration.</p><p class="project-note"><strong>Mini project:</strong> Tested dashboard component set<br><strong>Deploy:</strong> Vercel or Netlify</p></article>
+                <article class="card course-card"><span class="lecture-range">LECTURES 85–90</span><h3>Final capstone</h3><p>Plan and build the final project, then review the code, debug issues and polish the experience.</p></article>
+            </div>
+        </section>
+
+        <section id="attendance" class="section split-section">
+            <div class="section-copy"><p class="eyebrow">SHOW UP FOR YOURSELF</p><h2>Attendance tracker</h2><p>Mark the classes you attended today. Your count stays on this device.</p><div class="attendance-total"><strong id="attendanceCount">0</strong><span>classes attended today</span></div>
+                <div class="button-row"><button id="attendBtn" type="button">＋ Mark attended</button><button id="undoAttendanceBtn" class="secondary" type="button">Undo</button><button id="resetAttendanceBtn" class="text-button" type="button">Reset today</button></div><p id="attendanceMessage" class="status-message" aria-live="polite"></p>
+            </div>
+            <div class="tip-card"><span class="tip-emoji">🌱</span><h3>Small habits add up</h3><p>Even showing up when you don’t feel fully ready is progress. Keep your streak realistic and kind.</p></div>
+        </section>
+
+        <section id="timetable" class="section tinted">
+            <div class="section-heading"><div><p class="eyebrow">KNOW WHAT’S NEXT</p><h2>Class timetable & reminders</h2></div><p class="muted">Reminders work while this page is open.</p></div>
+            <form id="scheduleForm" class="form-grid">
+                <label>Subject<input id="scheduleSubject" name="subject" required maxlength="40" placeholder="e.g. Computer Science"></label>
+                <label>Day<select id="scheduleDay" name="day" required><option value="1">Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option><option value="5">Friday</option><option value="6">Saturday</option><option value="0">Sunday</option></select></label>
+                <label>Start time<input id="scheduleTime" name="time" type="time" required></label>
+                <button type="submit">Add class</button>
+            </form>
+            <div class="table-wrap"><table><thead><tr><th>Day</th><th>Time</th><th>Subject</th><th>Reminder</th><th></th></tr></thead><tbody id="scheduleList"></tbody></table><p id="emptySchedule" class="empty-state">No classes yet. Add a class above to build your timetable.</p></div>
+        </section>
+
+        <section id="quiz" class="section quiz-section">
+            <div class="section-heading"><div><p class="eyebrow">QUICK PRACTICE</p><h2>Java & HTML quiz</h2></div><span id="quizProgress" class="pill">Question 1 of 5</span></div>
+            <div class="quiz-box card"><div class="quiz-meta"><span id="quizTopic" class="topic-tag">Java</span><span id="quizScoreLabel" class="muted">Score: 0</span></div><h3 id="question"></h3><div id="options" class="quiz-options"></div><p id="quizResult" aria-live="polite"></p><button id="nextQuestion" type="button" class="secondary" hidden>Next question →</button></div>
+        </section>
+
+        <section id="coding" class="section coding-section">
+            <div class="section-heading"><div><p class="eyebrow">LEARN BY TRYING</p><h2>Code practice & snippets</h2></div><p class="muted">Java and HTML starter examples</p></div>
+            <div class="coding-layout">
+                <article class="card code-card"><div class="code-card-heading"><div><span class="topic-tag">PRACTICE TASK</span><h3>Find the largest number</h3></div><span class="language-tag">Java</span></div><p>Write a Java method that returns the largest number in an integer array.</p><textarea id="codeInput" aria-label="Java practice code" placeholder="Paste or write your Java solution here..."></textarea><div class="button-row"><button id="checkCodeBtn" type="button">Check my snippet</button><button id="clearCodeBtn" class="secondary" type="button">Clear</button></div><pre id="codeOutput" aria-live="polite">Your code will be checked for a few common basics. It will not be compiled or executed in the browser.</pre></article>
+                <article class="card snippets-card"><div class="code-card-heading"><div><span class="topic-tag">QUICK REFERENCE</span><h3>Starter snippets</h3></div></div><div class="snippet-tabs" role="tablist" aria-label="Snippet language"><button type="button" class="snippet-tab active" data-snippet="java" role="tab" aria-selected="true">Java</button><button type="button" class="snippet-tab" data-snippet="html" role="tab" aria-selected="false">HTML</button></div><pre id="snippetCode" class="snippet-code"></pre><button id="copySnippet" class="secondary" type="button">Copy snippet</button><p id="copyMessage" class="status-message" aria-live="polite"></p></article>
+            </div>
+        </section>
+
+        <section id="helpful" class="section tinted helpful-section">
+            <div class="section-heading"><div><p class="eyebrow">A LITTLE EXTRA SUPPORT</p><h2>Helpful study tools</h2></div></div>
+            <div class="helpful-grid">
+                <article class="card tool-card"><span class="tool-icon">⏱️</span><h3>Focus timer</h3><p>Try one 25-minute focus session, then take a short break.</p><div class="timer-display" id="timerDisplay">25:00</div><div class="button-row"><button id="timerStart" type="button">Start focus</button><button id="timerReset" class="secondary" type="button">Reset</button></div><p id="timerMessage" class="status-message" aria-live="polite"></p></article>
+                <article class="card tool-card"><span class="tool-icon">🧠</span><h3>Study task list</h3><p>Write down one manageable next step.</p><form id="taskForm" class="task-form"><label class="sr-only" for="taskInput">New study task</label><input id="taskInput" maxlength="100" placeholder="e.g. Review arrays for 15 min" required><button type="submit">Add</button></form><ul id="taskList" class="task-list"></ul><p class="muted small">Completed: <span id="completedTasks">0</span></p></article>
+                <article class="card tool-card encouragement"><span class="tool-icon">💡</span><h3>Study tip</h3><p id="studyTip">Try explaining one idea from today in your own words. If it feels tricky, you’ve found a great topic to review.</p><button id="newTip" class="secondary" type="button">Another tip</button></article>
+            </div>
+        </section>
+    </main>
+    <footer><p>© 2026 StudyFlow <span>·</span> Made for the next small win ✨</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
